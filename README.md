@@ -8,3 +8,7 @@ A simple Terraform starter project for provisioning AWS infrastructure using Ter
 - Uses Terraform best practices
 
 ## Folder structure
+## Future improvements
+- Add subnets and route tables
+- Introduce security groups
+- Modularize Terraform configuration
